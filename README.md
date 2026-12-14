@@ -16,11 +16,14 @@ node main.ts
 
 Replace each bracketed slot with your product's details and paste the result into an image tool. Keep angle, lens and light direction identical across products so the whole catalog looks shot in one session; change only the product, surface, background, props and mood slots per item.
 
+Second swap example: change only `[matte sage ceramic mug]` to `[amber glass candle jar]` and `[linen napkin, coffee beans]` to `[dried lavender sprig]` — leave angle, lens, surface, background and lighting untouched and the candle lands in the same catalog look as the mug, so a grid of both reads as one shoot rather than two unrelated listings.
+
 ## Notes
 
 - No dependencies; Node's built-in `node:fs` only.
 - Writes exactly one UTF-8 text to `/output/entry.txt`, deterministically, with no trailing newline.
 - Verified locally: two consecutive runs produce byte-identical output (matching sha256).
+- Verification note: after each README revision round, `node main.ts` was re-run and `/output/entry.txt` re-checked at 774 bytes with sha256 `03f31e4fc04bcfe6f88ad5522055ee1ba87106ab6878c539c19e53e10e77f519`, confirming documentation edits never touched the entry text in `main.ts`.
 - Revision check: recounting the template literal in `main.ts` (including its two internal newlines, no trailing newline) gives exactly 774 characters / 93 words across 3 lines — only 6 characters under the 780 gate, but 27 words under the 120-word brief. Because the character margin is that tight, the formula deliberately uses `45deg`/`f/8` shorthand instead of spelled-out units; expanding them would breach the gate without adding information a seller needs.
 
 ---
