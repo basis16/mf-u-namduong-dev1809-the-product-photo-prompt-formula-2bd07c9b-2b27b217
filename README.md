@@ -21,6 +21,7 @@ Replace each bracketed slot with your product's details and paste the result int
 - No dependencies; Node's built-in `node:fs` only.
 - Writes exactly one UTF-8 text to `/output/entry.txt`, deterministically, with no trailing newline.
 - Verified locally: two consecutive runs produce byte-identical output (matching sha256).
+- Revision check: recounting the template literal in `main.ts` (including its two internal newlines, no trailing newline) gives exactly 774 characters / 93 words across 3 lines — only 6 characters under the 780 gate, but 27 words under the 120-word brief. Because the character margin is that tight, the formula deliberately uses `45deg`/`f/8` shorthand instead of spelled-out units; expanding them would breach the gate without adding information a seller needs.
 
 ---
 
